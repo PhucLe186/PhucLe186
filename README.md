@@ -6,6 +6,3 @@
 
 </div>
 
-### About
-
-I build server-side applications with a focus on REST API design, authentication (JWT, refresh tokens, cookies, bcrypt) and maintainable, layered project structure.
